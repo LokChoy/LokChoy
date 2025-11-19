@@ -13,7 +13,7 @@ I am a recent Math and Statistics graduate students specializing in data analyti
 
 ---
 
-##Featured Projects
+## Featured Projects
 
 ## NBA Sports Analytics(Comming soon)
 
@@ -26,7 +26,7 @@ Includes fixed effects, random effects, nonlinear modeling
 
 ---
 
-##What I am learning Now
+## What I am learning Now
 -- Build predictive model
 -- Applying data mining to sports analysis
 -- Improving SQL queries and database workflows 
