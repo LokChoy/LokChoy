@@ -15,7 +15,7 @@ I am a recent Math and Statistics graduate students specializing in data analyti
 
 ## Featured Projects
 
-## NBA Sports Analytics(Comming soon)
+### NBA Sports Analytics(Comming soon)
 
 ### Raptors Stats Dashboard
 SQL + Tableau dashboard analyzing Players shooting efficiency, player metrics performance
@@ -27,10 +27,10 @@ Includes fixed effects, random effects, nonlinear modeling
 ---
 
 ## What I am learning Now
--- Build predictive model
--- Applying data mining to sports analysis
--- Improving SQL queries and database workflows 
--- Advanced data visulization and dashboard design
+- Build predictive model
+- Applying data mining to sports analysis
+- Improving SQL queries and database workflows 
+- Advanced data visulization and dashboard design
 
 ---
 
